@@ -265,9 +265,220 @@ font-weight: 500;
 
 }
 
+/* ===== LINKS E NAVEGAÇÃO ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+.logo {
+    color: #ffffff;
+}
+
+.menu a {
+    color: #fff2e780;
+    transition: color 0.2s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #fff2e7;
+}
+
+.link-github {
+    color: #fff2e7;
+    border: 1px solid #a45a49;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background 0.2s;
+}
+
+.link-github:hover {
+    background: #a45a49;
+}
+
+.botao-rolar {
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: #a45a49;
+    line-height: 0;
+}
+
+.link-seta {
+    color: #e7a80e;
+    font-weight: 600;
+}
+
+.link-seta:hover {
+    text-decoration: underline;
+}
+
+.receitas-ver-todas {
+    margin-top: 2rem;
+    align-self: center;
+}
+
+/* ===== CABEÇALHO DAS PÁGINAS INTERNAS ===== */
+.pagina-background {
+    background: #181012;
+}
+
+.pagina-cabecalho {
+    max-width: 1120px;
+    margin: auto;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pagina-subtitulo {
+    color: #c7bab3;
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+/* ===== PÁGINA RECEITAS ===== */
+.receitas-card {
+    scroll-margin-top: 2rem;
+}
+
+.receita-imagem {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: 0.3rem;
+}
+
+.receita-ingredientes {
+    list-style: disc;
+    padding-left: 1.25rem;
+    color: #c7bab3;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+/* ===== PÁGINA NOVIDADES ===== */
+.novidades-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.novidade-card {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    background: #241a1c;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+.novidade-card > img {
+    width: 12rem;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: 0.3rem;
+    flex-shrink: 0;
+}
+
+.novidade-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* ===== PÁGINA MELHOR AVALIADOS ===== */
+.ranking {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ranking-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    background: #241a1c;
+    padding: 1.25rem 2rem;
+    border-radius: 0.5rem;
+}
+
+.ranking-posicao {
+    font-family: Teko, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #a45a49;
+    width: 2rem;
+    text-align: center;
+}
+
+.ranking-item > img {
+    width: 4rem;
+    height: 4rem;
+    object-fit: cover;
+    border-radius: 0.3rem;
+}
+
+.ranking-texto {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+/* ===== RODAPÉ ===== */
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-links a {
+    color: #c7bab3;
+}
+
+.footer-links a:hover {
+    color: #fff2e7;
+}
+
 /* no celular, 1 card por linha */
 @media screen and (max-width: 768px){
     .receitas-card-container{
         grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 1.5rem 1rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .novidade-card {
+        flex-direction: column;
+    }
+
+    .novidade-card > img {
+        width: 100%;
+    }
+
+    .ranking-item {
+        flex-wrap: wrap;
+        padding: 1rem;
     }
 }

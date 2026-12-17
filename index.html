@@ -15,14 +15,14 @@
 <body>
     <header>
         <nav>
-            <span class="logo">Vall&Coffe</span>
+            <a href="index.html" class="logo">Vall&Coffe</a>
             <ul class="menu">
-                <li><a>Home</a></li>
-                <li><a>Receitas</a></li>
-                <li><a>Novidades</a></li>
-                <li><a>Melhor Avaliados</a></li>
+                <li><a href="index.html" class="ativo" aria-current="page">Home</a></li>
+                <li><a href="receitas.html">Receitas</a></li>
+                <li><a href="novidades.html">Novidades</a></li>
+                <li><a href="melhor-avaliados.html">Melhor Avaliados</a></li>
             </ul>
-            <!-- <a>GitHub</a> -->
+            <a href="https://github.com/valprogramacao/landing-page" class="link-github" target="_blank" rel="noopener">GitHub</a>
         </nav>
     </header>
     <main>
@@ -56,12 +56,12 @@
             </section>
         </div>
         <section class="botao-container">
-            <button>
-                <img src="assets/chevrons-down.svg" alt="botão">
-            </button>
+            <a href="#receitas" class="botao-rolar" aria-label="Ir para as receitas">
+                <img src="assets/chevrons-down.svg" alt="">
+            </a>
         </section>
 
-        <section class="receitas">
+        <section class="receitas" id="receitas">
             <header class="receitas-cabecalho">
                 <span class="destaque marrom">receitas</span>
                 <h2 class="receitas-titulo">Confira as últimas receitas</h2>
@@ -126,10 +126,17 @@
                     </div>
                 </div>
             </div> <!-- fim .receitas-card-container -->
+            <a href="receitas.html" class="link-seta receitas-ver-todas">Ver todas as receitas &rarr;</a>
         </section>
 
     </main>
     <footer>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+            <li><a href="novidades.html">Novidades</a></li>
+            <li><a href="melhor-avaliados.html">Melhor Avaliados</a></li>
+        </ul>
         <p class="footer-copy">&copy; 2026 Vall&Coffe.</p>
         <p class="footer-autor">Feito com Muito Amor 	&#10084;&#65039;&#65039; por Valdirene Bombini</p>
     </footer>
